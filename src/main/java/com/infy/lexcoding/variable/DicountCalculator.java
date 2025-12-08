@@ -1,7 +1,7 @@
 package com.infy.lexcoding.variable;
 
 public class DicountCalculator {
-	
+// this is for calculator discount	
 	public double calculateDscount(int totalAmount, int discount) {
 		
 		return totalAmount*(1-(double) discount/100);
